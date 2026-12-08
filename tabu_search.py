@@ -301,8 +301,8 @@ def main(seed):
 if __name__ == "__main__":
     #guardare def main
     results, evals, operations, runs = [], [], [], {}
-    seeds =[0, 17, 12423, 3, 865]
-    #seeds = rd.sample(range(10000), 1000)
+    #seeds =[0, 17, 12423, 3, 865]
+    seeds = rd.sample(range(10000), 1000)
 
 
    
